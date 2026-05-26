@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Access Logs</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <div class="navbar">
+
+        <div class="logo">
+            Security Logs
+        </div>
+
+        <div class="nav-links">
+
+            <a href="/">
+                Home
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- LOGS SECTION -->
+
+    <section style="padding:50px;">
+
+        <h1 style="
+            margin-bottom:30px;
+            color:#38bdf8;
+        ">
+
+            Access Logs
+
+        </h1>
+
+        <div style="overflow-x:auto;">
+
+            {{ tables|safe }}
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Register User</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">
+            Register User
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/start">Start Recognition</a>
+            <a href="/logs">View Logs</a>
+        </div>
+
+    </div>
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>
+                Register Authorized User
+            </h1>
+
+            <p>
+                Enter the user name below. After submitting, the webcam will open
+                and capture face images for biometric authentication training.
+            </p>
+
+            <form action="/register" method="POST">
+
+                <input
+                    type="text"
+                    name="user_name"
+                    placeholder="Enter user name"
+                    required
+                    style="
+                        padding: 15px;
+                        width: 300px;
+                        border-radius: 8px;
+                        border: none;
+                        margin-bottom: 20px;
+                        font-size: 16px;
+                    "
+                >
+
+                <br>
+
+                <button
+                    type="submit"
+                    style="
+                        padding: 14px 25px;
+                        background: #38bdf8;
+                        color: #020617;
+                        border: none;
+                        border-radius: 8px;
+                        font-weight: bold;
+                        cursor: pointer;
+                    "
+                >
+                    Start Face Registration
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="card">
+
+            <h2>
+                Registration Steps
+            </h2>
+
+            <ul>
+                <li>✔ Enter authorized user name</li>
+                <li>✔ Webcam captures face images</li>
+                <li>✔ Dataset is saved automatically</li>
+                <li>✔ Model training starts after capture</li>
+                <li>✔ User becomes authorized</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

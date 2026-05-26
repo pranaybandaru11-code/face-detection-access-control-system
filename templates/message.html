@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>{{ title }}</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">
+            SecureFace Access
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/register">Register User</a>
+            <a href="/train">Train Model</a>
+            <a href="/start">Start Recognition</a>
+            <a href="/logs">View Logs</a>
+        </div>
+
+    </div>
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>
+                {{ title }}
+            </h1>
+
+            <p>
+                {{ message }}
+            </p>
+
+            <div class="buttons">
+
+                <a href="/">
+                    Back Home
+                </a>
+
+                <a href="/train" class="secondary">
+                    Train Model
+                </a>
+
+                <a href="/start" class="secondary">
+                    Start Recognition
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>
+                System Status
+            </h2>
+
+            <ul>
+                <li>✔ Request received</li>
+                <li>✔ Backend process started</li>
+                <li>✔ Camera window may open separately</li>
+                <li>✔ Continue with next step after completion</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>
